@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Editor de Autômatos de Pilha ---
+node_modules/
+frontend/dist/
+.vercel/
+.DS_Store
+*.tsbuildinfo
